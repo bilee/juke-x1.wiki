@@ -4,12 +4,13 @@ Hardware List:
 
 -OSOYOO Leonardo Pro Micro ATmega32U4 16MHz 5V Replace ATmega328 Arduino Pro Mini- this connects to membrane keypad
 
--PAM8403 Mini Digital Power Amplifier Board Class D 2*3W 2.5-5V input
-
-![jukex1-amp-classD.jpg](http://www.wiredhill.com/images/jukex1/jukex1-amp-classD.jpg)
-
 -4 x 4 Matrix Array 16 Key Membrane Switch Keypad
+![4X4-MS-4.jpg](http://www.wiredhill.com/images/jukex1/4X4-MS-4.jpg)
 
 keypad-membrane-overlay1
 
 ![jukex1-keypad-membrane-overlay1.jpg](http://www.wiredhill.com/images/jukex1/jukex1-keypad-membrane-overlay1.jpg)
+
+-PAM8403 Mini Digital Power Amplifier Board Class D 2*3W 2.5-5V input
+
+![jukex1-amp-classD.jpg](http://www.wiredhill.com/images/jukex1/jukex1-amp-classD.jpg)
