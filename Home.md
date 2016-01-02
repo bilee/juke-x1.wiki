@@ -3,6 +3,7 @@ Welcome to the juke-x1 wiki!
 Hardware List:
 
 -OSOYOO Leonardo Pro Micro ATmega32U4 16MHz 5V Replace ATmega328 Arduino Pro Mini- this connects to membrane keypad
+![jukex1-micro-clone.jpg](http://www.wiredhill.com/images/jukex1-micro-clone.jpg)
 
 -4 x 4 Matrix Array 16 Key Membrane Switch Keypad
 ![4X4-MS-4.jpg](http://www.wiredhill.com/images/jukex1/4X4-MS-4.jpg)
