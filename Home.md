@@ -6,6 +6,10 @@ Hardware List:
 
 -PAM8403 Mini Digital Power Amplifier Board Class D 2*3W 2.5-5V input
 
+![jukex1-amp-classD.jpg](http://www.wiredhill.com/images/jukex1/jukex1-amp-classD.jpg)
+
+-4 x 4 Matrix Array 16 Key Membrane Switch Keypad
+
 keypad-membrane-overlay1
 
 ![jukex1-keypad-membrane-overlay1.jpg](http://www.wiredhill.com/images/jukex1/jukex1-keypad-membrane-overlay1.jpg)
