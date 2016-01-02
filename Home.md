@@ -7,6 +7,7 @@ Hardware List:
 ![jukex1-micro-clone.jpg](http://www.wiredhill.com/images/jukex1/jukex1-micro-clone.jpg)
 
 -4 x 4 Matrix Array 16 Key Membrane Switch Keypad
+
 ![4X4-MS-4.jpg](http://www.wiredhill.com/images/jukex1/4X4-MS-4.jpg)
 
 keypad-membrane-overlay1
