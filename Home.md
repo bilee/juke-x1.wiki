@@ -17,3 +17,6 @@ keypad-membrane-overlay1
 -PAM8403 Mini Digital Power Amplifier Board Class D 2*3W 2.5-5V input
 
 ![jukex1-amp-classD.jpg](http://www.wiredhill.com/images/jukex1/jukex1-amp-classD.jpg)
+
+
+![class-d-amp-wiring_cigarbox.jpg](http://www.wiredhill.com/images/jukex1/class-d-amp-wiring_cigarbox.jpg)
