@@ -2,7 +2,9 @@ Welcome to the juke-x1 wiki!
 
 Hardware List:
 
-OSOYOO Leonardo Pro Micro ATmega32U4 16MHz 5V Replace ATmega328 Arduino Pro Mini- this connects to membrane keypad
+-OSOYOO Leonardo Pro Micro ATmega32U4 16MHz 5V Replace ATmega328 Arduino Pro Mini- this connects to membrane keypad
+
+-PAM8403 Mini Digital Power Amplifier Board Class D 2*3W 2.5-5V input
 
 keypad-membrane-overlay1
 
