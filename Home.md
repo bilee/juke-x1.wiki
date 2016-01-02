@@ -18,5 +18,6 @@ keypad-membrane-overlay1
 
 ![jukex1-amp-classD.jpg](http://www.wiredhill.com/images/jukex1/jukex1-amp-classD.jpg)
 
+class-d-amp-wiring_cigarbox
 
 ![class-d-amp-wiring_cigarbox.jpg](http://www.wiredhill.com/images/jukex1/class-d-amp-wiring_cigarbox.jpg)
