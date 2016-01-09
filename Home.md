@@ -37,7 +37,10 @@ On micro clone, use pins 2-9;
 This works with the keypad_quiktyper_cmus_4x4_4_LED_2016 sketch on the juke-x1 main page.
 
 
+
 cmus-jukex1-keybinding
+
+edit keybindings with `bind -f <context> <key> <command>`
 
 ![cmus-jukex1-keybinding-a.jpg] (http://www.wiredhill.com/images/jukex1/cmus-jukex1-keybinding-a.jpg)
 
