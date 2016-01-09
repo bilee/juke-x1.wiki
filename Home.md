@@ -33,3 +33,6 @@ keypad pins 1-4 are Row 1-4 (micro clone pins 6-9);
 keypad pins 5-8 are Column 1-4 (micro clone pins 2-5);
 
 On micro clone, use pins 2-9; 
+
+This works with the keypad_quiktyper_cmus_4x4_4_LED_2016 sketch on the juke-x1 main page.
+
