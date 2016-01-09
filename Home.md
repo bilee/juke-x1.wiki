@@ -25,3 +25,11 @@ class-d-amp-wiring_cigarbox
 arduino-clone-keypad-wiring
 
 ![arduino-clone-keypad-wiring400.jpg] (http://www.wiredhill.com/images/jukex1/arduino-clone-keypad-wiring400.jpg)
+
+wires= green yellow red black
+
+keypad pins 1-4 are Row 1-4 (micro clone pins 6-9);
+
+keypad pins 5-8 are Column 1-4 (micro clone pins 2-5);
+
+On micro clone, use pins 2-9; 
