@@ -38,6 +38,7 @@ This works with the keypad_quiktyper_cmus_4x4_4_LED_2016 sketch on the juke-x1 m
 
 
 cmus-jukex1-keybinding
+
 ![cmus-jukex1-keybinding-a.jpg] (http://www.wiredhill.com/images/jukex1/cmus-jukex1-keybinding-a.jpg)
 
 ![cmus-jukex1-keybinding-b.jpg] (http://www.wiredhill.com/images/jukex1/cmus-jukex1-keybinding-b.jpg)
