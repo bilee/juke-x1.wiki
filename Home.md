@@ -21,3 +21,7 @@ keypad-membrane-overlay1
 class-d-amp-wiring_cigarbox
 
 ![class-d-amp-wiring_cigarbox.jpg](http://www.wiredhill.com/images/jukex1/class-d-amp-wiring_cigarbox.jpg)
+
+arduino-clone-keypad-wiring
+
+![arduino-clone-keypad-wiring400.jpg] (http://www.wiredhill.com/images/jukex1/arduino-clone-keypad-wiring400.jpg)
